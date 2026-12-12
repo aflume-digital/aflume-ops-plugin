@@ -1,0 +1,12 @@
+{
+  "name": "aflume-ops",
+  "description": "Plugin Aflume Connect para supervisores de workspace.",
+  "owner": { "name": "Aflume Digital", "url": "https://aflu.me" },
+  "plugins": [
+    {
+      "name": "aflume-ops",
+      "source": "./",
+      "description": "Aflume Connect MCP (OAuth 2.1) e skills para supervisores de workspace."
+    }
+  ]
+}

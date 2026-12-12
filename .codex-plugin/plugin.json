@@ -1,0 +1,21 @@
+{
+  "name": "aflume-ops",
+  "version": "1.0.0",
+  "description": "Aflume Connect MCP (OAuth 2.1) e skills para supervisores de workspace.",
+  "author": { "name": "Aflume Digital", "url": "https://aflu.me" },
+  "homepage": "https://github.com/aflume-digital/aflume-ops-plugin",
+  "repository": "https://github.com/aflume-digital/aflume-ops-plugin",
+  "license": "MIT",
+  "keywords": ["aflume", "connect", "mcp", "oauth", "whatsapp", "skills"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Aflume Connect",
+    "shortDescription": "Operação e refinamento do bot Connect",
+    "longDescription": "Conecta o Codex ao Aflume Connect do seu workspace via OAuth 2.1 e traz skills para relatórios operacionais e refinamento do bot.",
+    "developerName": "Aflume Digital",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://aflu.me"
+  }
+}

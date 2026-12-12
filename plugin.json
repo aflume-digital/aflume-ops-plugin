@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aflume-ops",
+  "version": "1.0.0",
+  "description": "Aflume Connect MCP (OAuth 2.1) e skills para supervisores de workspace no Cursor, Claude e Codex.",
+  "author": { "name": "Aflume Digital", "url": "https://aflu.me" },
+  "homepage": "https://github.com/aflume-digital/aflume-ops-plugin",
+  "repository": "https://github.com/aflume-digital/aflume-ops-plugin",
+  "license": "MIT",
+  "keywords": ["aflume", "connect", "mcp", "oauth", "whatsapp", "skills"]
+}

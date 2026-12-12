@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aflume-connect": {
+      "type": "http",
+      "url": "https://portal.aflu.me/api/portal/mcp"
+    }
+  }
+}
